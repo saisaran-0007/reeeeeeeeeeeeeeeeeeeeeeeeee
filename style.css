@@ -1,0 +1,37 @@
+/* CareerX – careers module. Reuses tokens from style.css */
+:root { --good: #16a34a; --bad: #dc2626; }
+.cat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+.cat:hover, .card.flat:hover { transform: none; }
+.tps { display: flex; flex-wrap: wrap; gap: 8px; }
+.tp {
+  font: 500 .85rem 'Poppins', sans-serif; color: var(--text); cursor: pointer; padding: 8px 14px; border-radius: 999px;
+  background: var(--field); border: 2px solid var(--line); transition: border-color .2s, transform .2s;
+}
+.tp:hover { border-color: var(--g1); transform: translateY(-2px); }
+.tp small { color: var(--muted); }
+.cta:disabled { opacity: .5; cursor: not-allowed; animation: none; transform: none; }
+.cta:disabled::after { display: none; }
+.card h3 { font-size: 1.5rem; margin-bottom: 8px; }
+.qhead { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 10px; font-weight: 600; }
+.qhead span { color: var(--muted); font-weight: 400; }
+.bar { height: 10px; border-radius: 99px; background: var(--line); overflow: hidden; margin-bottom: 22px; }
+.bar i { display: block; height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--g1), var(--g2)); transition: width .4s; }
+.q { margin-bottom: 18px !important; font-size: 1.3rem !important; }
+.opts { flex-direction: column; margin-bottom: 22px; }
+.opt span { display: flex; width: 100%; border-radius: 14px; padding: 14px 18px; }
+.result { text-align: center; }
+.ring { width: 190px; height: 190px; margin: 6px auto 4px; display: block; }
+.rb, .rf { fill: none; stroke-width: 10; }
+.rb { stroke: var(--line); }
+.rf { stroke: var(--g1); stroke-linecap: round; transition: stroke-dashoffset 1.2s ease-out; }
+.ring text { fill: var(--text); font: 700 26px 'Outfit', sans-serif; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px; margin: 18px 0; }
+.stat { padding: 14px; border-radius: 14px; background: var(--field); border: 1px solid var(--line); }
+.stat b { display: block; font: 700 1.4rem 'Outfit', sans-serif; }
+.stat span { font-size: .8rem; color: var(--muted); }
+.chart { display: flex; gap: 6px; align-items: flex-end; height: 90px; margin: 8px 0 4px; }
+.chart i { flex: 1; border-radius: 6px 6px 0 0; }
+.chart .ok { background: var(--good); }
+.chart .no { background: var(--bad); }
+.fb { margin: 18px auto; max-width: 560px; }
+@media (max-width: 720px) { .cat-grid { grid-template-columns: 1fr; } }
